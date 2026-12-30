@@ -1,6 +1,6 @@
 # Wrong Note
 
-a piano shop with a patient neighbour It works on phones and computers.
+A piano shop with a patient neighbour. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
