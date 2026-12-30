@@ -1,13 +1,20 @@
-# Responsive Navbar Interaction
-## [Watch it on youtube](https://youtu.be/bvq3xJKzV1w)
-### Responsive Navbar Interaction
+# Wrong Note
 
-- Responsive Navbar Interaction Using HTML CSS JavaScript 
-- It contains links that slide when you hover over them.
-- It includes a button that copies the email address.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+a piano shop with a patient neighbour It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Responsive Navbar Interaction by Bedimcode. The page, styles and scripts were rewritten; the pictures were drawn for this version.
